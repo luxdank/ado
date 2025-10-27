@@ -49,10 +49,10 @@ const Login = () => {
           {/* Title */}
           <div className="text-center mb-8">
             <h1 className="text-3xl font-bold text-gray-900 mb-2">
-              Mobi<span className="text-primary-600">Cidadão</span>
+              Alerta<span className="text-primary-600">Via</span>
             </h1>
             <p className="text-gray-600">
-              Juntos por uma cidade melhor
+              Sua cidade mais segura começa com um alerta
             </p>
           </div>
 
@@ -116,7 +116,7 @@ const Login = () => {
 
         {/* Footer */}
         <p className="text-center mt-6 text-white text-sm">
-          © 2024 MobiCidadão - Todos os direitos reservados
+          © 2024 AlertaVia - Todos os direitos reservados
         </p>
       </motion.div>
     </div>

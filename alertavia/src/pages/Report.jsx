@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Camera, MapPin, CheckCircle, ArrowLeft } from 'lucide-react';
 import Navbar from '../components/Navbar';
+import BottomNav from '../components/BottomNav';
 import Card from '../components/Card';
 import Input from '../components/Input';
 import Textarea from '../components/Textarea';
@@ -80,7 +81,7 @@ const Report = () => {
 
       // Redirect after 2 seconds
       setTimeout(() => {
-        navigate('/map');
+        navigate('/feed');
       }, 2000);
     }, 1500);
   };
@@ -111,7 +112,7 @@ const Report = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 pb-20 md:pb-0">
       <Navbar />
       
       <div className="max-w-3xl mx-auto px-4 py-8">
@@ -242,6 +243,8 @@ const Report = () => {
           </Card>
         </motion.div>
       </div>
+
+      <BottomNav />
     </div>
   );
 };

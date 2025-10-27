@@ -33,7 +33,7 @@ const Navbar = () => {
               <MapPin className="text-white" size={24} />
             </div>
             <span className="text-xl font-bold text-gray-900">
-              Mobi<span className="text-primary-600">Cidadão</span>
+              Alerta<span className="text-primary-600">Via</span>
             </span>
           </Link>
 
